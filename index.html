@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VPN Landing Page</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#ffffff;
+    color:#222;
+}
+
+header{
+    background:#f8f3e8;
+    padding:20px 8%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#e63946;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.hero{
+    background:#f8f3e8;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#00a676;
+    color:white;
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.hero-img{
+    margin-top:50px;
+    font-size:120px;
+}
+
+.section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+    padding:100px 10%;
+}
+
+.section img{
+    width:300px;
+}
+
+.text{
+    max-width:500px;
+}
+
+.text h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.text p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:80px 10%;
+}
+
+.card{
+    background:#fff;
+    padding:30px;
+    width:300px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin:20px 0;
+}
+
+.icon{
+    font-size:60px;
+}
+
+.stats{
+    background:#fdf5f5;
+    padding:80px 10%;
+    text-align:center;
+}
+
+.stats h2{
+    margin-bottom:50px;
+    font-size:40px;
+}
+
+.world{
+    font-size:120px;
+}
+
+.numbers{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    margin-top:40px;
+}
+
+.num h1{
+    font-size:50px;
+    color:#00a676;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:40px;
+}
+
+.section{
+    flex-direction:column;
+    text-align:center;
+}
+
+.cards{
+    flex-direction:column;
+    align-items:center;
+}
+
+.numbers{
+    flex-direction:column;
+    gap:30px;
+}
+
+nav ul{
+    display:none;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">ExpressVPN</div>
+
+<ul>
+<li><a href="#">Features</a></li>
+<li><a href="#">Security</a></li>
+<li><a href="#">Devices</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<h1>The VPN That Just Works</h1>
+<p>Go further with the #1 trusted leader in VPN services.</p>
+<button class="btn">Get ExpressVPN</button>
+
+<div class="hero-img">🌍</div>
+</section>
+
+<section class="section">
+
+<div>
+<img src="https://cdn-icons-png.flaticon.com/512/2913/2913133.png">
+</div>
+
+<div class="text">
+<h2>Secure Access Worldwide</h2>
+<p>
+Connect reliably from anywhere. Our network of high-speed
+servers across the globe puts you in control.
+</p>
+<button class="btn">Learn More</button>
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="text">
+<h2>One Click To A Safer Internet</h2>
+<p>
+Protect your personal information and browse privately
+wherever you are.
+</p>
+</div>
+
+<div>
+<img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png">
+</div>
+
+</section>
+
+<section class="cards">
+
+<div class="card">
+<div class="icon">🔒</div>
+<h3>Stronger Data Protection</h3>
+<p>Best-in-class encryption keeps your data secure.</p>
+</div>
+
+<div class="card">
+<div class="icon">🌎</div>
+<h3>Works Everywhere</h3>
+<p>Access content securely from any location.</p>
+</div>
+
+<div class="card">
+<div class="icon">⚡</div>
+<h3>Lightning Fast</h3>
+<p>Experience ultra-fast browsing and streaming.</p>
+</div>
+
+</section>
+
+<section class="stats">
+
+<h2>Ultra-Fast Servers Around The Globe</h2>
+
+<div class="world">🌍</div>
+
+<div class="numbers">
+
+<div class="num">
+<h1>160+</h1>
+<p>Locations</p>
+</div>
+
+<div class="num">
+<h1>94</h1>
+<p>Countries</p>
+</div>
+
+<div class="num">
+<h1>∞</h1>
+<p>Unlimited Bandwidth</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 ExpressVPN Landing Page | Internship Project</p>
+</footer>
+
+</body>
+</html>
